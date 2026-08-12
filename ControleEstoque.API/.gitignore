@@ -1,0 +1,27 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build
+bin/
+obj/
+
+# Logs
+*.log
+
+# NuGet
+packages/
+
+# Rider
+.idea/
+
+# User-specific files
+*.rsuser
+
+# Environment / local configuration
+appsettings.Development.json
+
+# OS
+.DS_Store
+Thumbs.db
