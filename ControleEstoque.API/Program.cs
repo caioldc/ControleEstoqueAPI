@@ -16,11 +16,12 @@ builder.Services.AddDbContext<AppDbContext>(options =>
 // 
 builder.Services.AddCors(options =>
 {
-    options.AddPolicy("MinhaPoliticaCors", builder =>
+    options.AddPolicy("MinhaPoliticaCors", policy =>
     {
-        builder.AllowAnyOrigin()
-               .AllowAnyMethod()
-               .AllowAnyHeader();
+        policy
+            .AllowAnyOrigin()
+            .AllowAnyMethod()
+            .AllowAnyHeader();
     });
 });
 
@@ -37,7 +38,7 @@ if (app.Environment.IsDevelopment())
     app.UseSwaggerUI();
 }
 
-app.UseHttpsRedirection();
+// app.UseHttpsRedirection();
 app.UseCors("MinhaPoliticaCors");
 app.UseAuthorization();
 app.MapControllers();

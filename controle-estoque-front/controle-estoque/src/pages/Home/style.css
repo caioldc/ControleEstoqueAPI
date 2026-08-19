@@ -1,0 +1,85 @@
+.container {
+    text-align: center;
+}
+
+.form-produto {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.form-produto input {
+    padding: 8px;
+}
+
+.form-produto button {
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+
+/* =========================
+   TABELA DE PRODUTOS
+========================= */
+
+.tabela-produtos {
+    margin: 0 auto;
+    border-collapse: collapse;
+    overflow: hidden;
+    background-color: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+
+/* Cabeçalho */
+
+.tabela-produtos th {
+    padding: 15px;
+    background-color: rgba(0, 0, 0, 0.25);
+    color: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.4);
+}
+
+
+/* Células */
+
+.tabela-produtos td {
+    padding: 14px;
+    color: #EAEAFF;
+    text-align: center;
+    border: 1px solid rgba(0, 0, 0, 0.4);
+}
+
+
+/* Linhas */
+
+.tabela-produtos tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+
+/* Hover nas linhas */
+
+.tabela-produtos tbody tr:hover {
+    background-color: rgba(108, 99, 255, 0.18);
+}
+
+
+/* Botões da tabela */
+
+.tabela-produtos button {
+    margin: 3px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+h1 {
+  color: white;
+}
+
+h2 {
+  color: white;
+}
